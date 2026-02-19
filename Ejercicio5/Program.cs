@@ -135,7 +135,7 @@ if (!AlumnoFechaNacimientoFiltro.Any())
 }
 else
 {
-    Console.WriteLine("Filtrando por apellido");
+    Console.WriteLine("Filtrando por fecha de nacimiento");
     foreach (var alumno in AlumnoFechaNacimientoFiltro)
     {
         Console.WriteLine($"|Nombre: {alumno.Nombre} " +
